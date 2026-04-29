@@ -1,4 +1,4 @@
-print("This is from Remote"))
+print("Manual test")
 print('second')
 print('third')
 print('fourth')
